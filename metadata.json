@@ -1,0 +1,6 @@
+{
+  "name": "Stagebill",
+  "description": "Event ticket booking platform with curated live events, real-time seat inventory, and organizer management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
