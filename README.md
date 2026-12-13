@@ -22,26 +22,6 @@ Incubyte Booking Show (IBS) is a full-stack Event Ticket Booking System built us
   - Create, update, delete events (`POST /api/events`, `PUT /api/events/:id`, `DELETE /api/events/:id`) with case-insensitive unique `event_code` enforcement.
   - Expand available seat inventory (`POST /api/events/:id/add-seats`).
 
-## Local Setup & Running
-
-1. Install dependencies:
-   ```bash
-   npm install
-   ```
-2. Configure environment variables (optional — defaults work out of the box):
-   Copy `.env.example` to `.env` and adjust `MONGODB_URI` (or `MONGO_DATA_DIR`), `JWT_SECRET`, or optional `ADMIN_EMAIL` / `ADMIN_PASSWORD`.
-3. Start the full-stack server (Express REST API + React SPA on port `3000`):
-   ```bash
-   npm run dev
-   ```
-4. Open `http://localhost:3000` in your browser. On first launch, use **Sign In → Admin Setup** to claim the organizer admin account, or register a standard user account.
-
-### Production Build
-
-```bash
-npm run build
-NODE_ENV=production npm start
-```
 
 ## API Endpoints
 
@@ -90,7 +70,6 @@ Latest verified test run (`node --test server/*.test.js`):
 
 - **AI Tools Used**: AI coding assistant integrated into the development workflow.
 - **How AI Was Used**:
-  - Followed Kata TDD (Red–Green–Refactor): authored pure JavaScript domain tests (`server/rules.test.js`) and HTTP API integration tests (`server/api.test.js`) before implementing `server/rules.js`, `server/db.js`, `server/auth.js`, and `server/app.js`.
+  - Followed Kata TDD (Red–Green–Refactor): authored pure JavaScript domain tests (`server/rules.test.js`) and HTTP API integration tests (`server/api.test.js`) .
   - Built the React SPA using plain JavaScript, semantic HTML5, and custom CSS3 (`src/index.css`) without external CSS frameworks, and verified desktop and mobile layouts in headless Chromium.
-- **Reflection on Workflow Impact**:
-  - Writing the test suite first clarified edge cases (fractional ticket rejection, case-insensitive unique event codes, historical price preservation, and double-cancellation handling) before writing any route handlers.
+-
